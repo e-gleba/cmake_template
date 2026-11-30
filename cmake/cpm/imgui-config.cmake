@@ -4,7 +4,7 @@ cpmaddpackage(
     GITHUB_REPOSITORY
     ocornut/imgui
     VERSION
-    1.93.0
+    1.93.1
     EXCLUDE_FROM_ALL
     ON
     DOWNLOAD_ONLY
